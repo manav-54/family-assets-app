@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Family Assets</title>
+    <meta name="claude:search" content="A family assets manager that records gold, stocks, mutual funds and SIPs, NPS, fixed deposits, property, cash and other investments and shows net worth in rupees. A person adds each asset, assigns it to family members, and reads totals, profit and loss, the split by category, a net worth chart, live gold and silver rates and upcoming deposit maturities. It is an ivory page with white sheets divided by thin lines, in forest green with a little gold: the net worth with its gain and a line chart, a table of the allocation with share, amount invested, gain, return and value that closes with a total, metal rates, and what is coming up; a dark version can be chosen. Also called a net worth tracker or wealth register." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2300b386'/%3E%3Cpath d='M8 24v-6h4v6zM14 24V13h4v11z' fill='%23ffffff' opacity='0.72'/%3E%3Cpath d='M20 24V8h4v16z' fill='%23ffffff'/%3E%3C/svg%3E" />
+    <!-- The phone's own bar takes the colour at the top of the page. Two of them, so that
+         "Match my computer" can follow it; src/lib/theme.ts sets both to what is chosen. -->
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#ffffff" />
+    <!-- Lets a phone's browser install the page to the home screen, where it opens in its own window. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Family Assets" />
+    <!-- A private family page: keep it out of search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <script>
+      // The page is light unless dark, or following the computer, was chosen in Setup.
+      // Apply that before the page is drawn, so it does not flash. See src/lib/theme.ts.
+      try {
+        var t = localStorage.getItem('family-assets:theme');
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+        if (t === 'system') document.documentElement.removeAttribute('data-theme');
+      } catch (e) {}
+    </script>
+    <script type="module" src="./assets/index-kCX-rqhj.js"></script>
+    <link rel="stylesheet" href="./assets/index-BJaBswvL.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
